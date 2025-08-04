@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Presentación - Elvis Ronald</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Google Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap');
+
+    :root {
+      --primary: #3f51b5;
+      --accent: #ff9800;
+      --background: #f5f6fa;
+      --white: #fff;
+      --text: #222;
+      --shadow: 0 8px 24px rgba(63,81,181,0.12);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      font-family: 'Roboto', Arial, sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      background: var(--white);
+      box-shadow: var(--shadow);
+      border-radius: 24px;
+      padding: 2.5rem 2rem 2rem 2rem;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      margin: 0 auto 1.5rem auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(63,81,181,0.13);
+      animation: bounce 1.1s cubic-bezier(.68,-0.55,.27,1.55);
+    }
+    @keyframes bounce {
+      0%   { transform: scale(0.7);}
+      60%  { transform: scale(1.05);}
+      80%  { transform: scale(0.97);}
+      100% { transform: scale(1);}
+    }
+    .avatar-img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--white);
+    }
+
+    h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.1rem;
+      color: var(--primary);
+      margin: 0 0 0.5rem 0;
+      letter-spacing: 1px;
+      animation: slideInLeft 1s cubic-bezier(.75,.15,.55,1.09);
+    }
+    @keyframes slideInLeft {
+      from {opacity: 0; transform: translateX(-60px);}
+      to {opacity: 1; transform: translateX(0);}
+    }
+
+    .subtitle {
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+      animation: slideInRight 1s cubic-bezier(.75,.15,.55,1.09) 0.2s backwards;
+    }
+    @keyframes slideInRight {
+      from {opacity: 0; transform: translateX(60px);}
+      to {opacity: 1; transform: translateX(0);}
+    }
+
+    .description {
+      font-size: 1rem;
+      margin-bottom: 1.7rem;
+      line-height: 1.6;
+      animation: fadeInDesc 1s 0.3s backwards;
+    }
+    @keyframes fadeInDesc {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    .button {
+      background: linear-gradient(90deg, var(--primary) 60%, var(--accent) 100%);
+      color: var(--white);
+      border: none;
+      border-radius: 24px;
+      padding: 0.7em 2em;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(63,81,181,0.20);
+      transition: transform 0.18s, box-shadow 0.18s;
+      animation: popUp 0.7s cubic-bezier(.66,0,.25,1.2) 0.5s backwards;
+    }
+    .button:hover {
+      transform: scale(1.07);
+      box-shadow: 0 4px 16px rgba(255,152,0,0.18);
+    }
+    @keyframes popUp {
+      from {transform: translateY(30px);}
+      to {transform: translateY(0);}
+    }
+
+    .social {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      opacity: 0;
+      animation: fadeInSocial 0.8s 0.8s forwards;
+    }
+    @keyframes fadeInSocial {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    .social a {
+      color: var(--primary);
+      background: var(--background);
+      border-radius: 50%;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      box-shadow: 0 2px 8px rgba(63,81,181,0.09);
+      transition: background 0.15s, color 0.2s;
+      text-decoration: none;
+    }
+    .social a:hover {
+      background: var(--accent);
+      color: var(--white);
+    }
+  </style>
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/6e7ea1c29a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="avatar">
+      <!-- Puedes cambiar la imagen aquí por tu foto personal -->
+      <img class="avatar-img" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto de Elvis Ronald">
+    </div>
+    <h1>ELVIS RONALD</h1>
+    <div class="subtitle">Estudiante de Computación</div>
+    <div class="description">
+      ¡Hola! Soy Elvis Ronald, estudiante apasionado de la carrera de Computación en el <b>Instituto Computron</b>. Me encanta aprender sobre tecnología, desarrollo de software y cómo la computación puede transformar el mundo. <br><br>
+      Busco crecer cada día como profesional y compartir mi conocimiento con los demás.
+    </div>
+    <button class="button" onclick="alert('¡Gracias por visitar mi presentación! 😊');">Contáctame</button>
+    <div class="social">
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+</body>
+</html>
